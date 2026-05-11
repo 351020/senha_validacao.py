@@ -3,10 +3,10 @@ def verificar_seguranca(senha):
     comuns = ["123456", "senha", "admin", "querty"]
     
     if senha in comuns:
-        return "❌ Péssima! Essa senha é manjada demais."
+        return " Péssima! Essa senha é manjada demais."
     
     if len(senha) < 8:
-        return "⚠️ Curta demais. No mínimo 8 caracteres, chefia!"
+        return " Curta demais. No mínimo 8 caracteres, chefia!"
     
     return "✅ Boa! Já é um começo melhor."
 
